@@ -1,0 +1,172 @@
+magic
+tech scmos
+timestamp 1795255826
+<< checkpaint >>
+rect -67 -67 355 171
+<< metal1 >>
+rect 0 94 4 100
+rect 0 0 4 6
+<< metal2 >>
+rect 17 53 20 61
+rect 35 53 38 61
+rect 107 53 110 61
+rect 125 53 128 61
+rect 197 53 200 61
+rect 215 53 218 61
+rect 251 53 254 61
+rect 269 53 272 61
+rect 8 44 11 47
+rect 17 39 20 47
+rect 26 44 29 47
+rect 35 30 38 47
+rect 44 44 47 47
+rect 71 44 74 52
+rect 80 39 83 47
+rect 98 44 101 52
+rect 107 30 110 47
+rect 116 44 119 47
+rect 125 21 128 47
+rect 134 39 137 47
+rect 161 44 164 52
+rect 170 39 173 47
+rect 188 39 191 47
+rect 197 39 200 47
+rect 206 44 209 47
+rect 215 30 218 47
+rect 224 44 227 52
+rect 242 44 245 47
+rect 251 39 254 47
+rect 260 44 263 47
+rect 269 30 272 47
+rect 278 44 281 47
+<< m3contact >>
+rect 16 61 21 66
+rect 106 61 111 66
+rect 196 61 201 66
+rect 250 61 255 66
+rect 70 52 75 57
+rect 97 52 102 57
+rect 160 52 165 57
+rect 223 52 228 57
+rect 16 34 21 39
+rect 79 34 84 39
+rect 34 25 39 30
+rect 106 25 111 30
+rect 133 34 138 39
+rect 169 34 174 39
+rect 187 34 192 39
+rect 196 34 201 39
+rect 250 34 255 39
+rect 214 25 219 30
+rect 268 25 273 30
+rect 124 16 129 21
+<< metal3 >>
+rect 21 62 25 65
+rect 111 62 115 65
+rect 201 62 205 65
+rect 255 62 259 65
+rect 75 53 97 56
+rect 165 53 223 56
+rect 21 35 34 38
+rect 84 35 133 38
+rect 174 35 187 38
+rect 201 35 214 38
+rect 255 35 268 38
+rect 30 26 34 29
+rect 111 26 124 29
+rect 210 26 214 29
+rect 264 26 268 29
+rect 120 17 124 20
+<< m234contact >>
+rect 34 61 39 66
+rect 124 61 129 66
+rect 214 61 219 66
+rect 268 61 273 66
+<< m4contact >>
+rect 25 61 30 66
+rect 115 61 120 66
+rect 205 61 210 66
+rect 259 61 264 66
+rect 34 34 39 39
+rect 214 34 219 39
+rect 268 34 273 39
+rect 25 25 30 30
+rect 124 25 129 30
+rect 205 25 210 30
+rect 259 25 264 30
+rect 115 16 120 21
+<< metal4 >>
+rect 26 30 29 61
+rect 35 39 38 61
+rect 116 21 119 61
+rect 125 30 128 61
+rect 206 30 209 61
+rect 215 39 218 61
+rect 260 30 263 61
+rect 269 39 272 61
+use tgmux  X1 ../cells
+timestamp 1794296503
+transform 1 0 0 0 1 0
+box 0 0 54 104
+use tgmux  X2
+timestamp 1794296503
+transform 1 0 90 0 1 0
+box 0 0 54 104
+use tgmux  X3
+timestamp 1794296503
+transform 1 0 180 0 1 0
+box 0 0 54 104
+use tgmux  X4
+timestamp 1794296503
+transform 1 0 234 0 1 0
+box 0 0 54 104
+use inv_4_10  X5 ../cells
+timestamp 1793864846
+transform 1 0 54 0 1 0
+box 0 0 36 104
+use inv_4_10  X6
+timestamp 1793864846
+transform 1 0 144 0 1 0
+box 0 0 36 104
+<< labels >>
+rlabel metal2 27 45 27 45 0 s0
+port 1 nsew
+rlabel metal2 117 45 117 45 0 s1
+port 2 nsew
+rlabel metal2 207 45 207 45 0 s2
+port 3 nsew
+rlabel metal2 261 45 261 45 0 s3
+port 4 nsew
+rlabel m3contact 36 27 36 27 0 p0
+port 5 nsew
+rlabel m3contact 126 18 126 18 0 p1
+port 6 nsew
+rlabel m3contact 216 27 216 27 0 p2
+port 7 nsew
+rlabel m3contact 270 27 270 27 0 p3
+port 8 nsew
+rlabel m3contact 18 36 18 36 0 p0b
+port 9 nsew
+rlabel m3contact 108 27 108 27 0 p1b
+port 10 nsew
+rlabel m3contact 198 36 198 36 0 p2b
+port 11 nsew
+rlabel m3contact 252 36 252 36 0 p3b
+port 12 nsew
+rlabel metal2 9 45 9 45 0 c0
+port 13 nsew
+rlabel metal2 72 45 72 45 0 c1
+port 14 nsew
+rlabel metal2 162 45 162 45 0 c2b
+port 15 nsew
+rlabel metal2 243 45 243 45 0 c3
+port 16 nsew
+rlabel metal2 45 45 45 45 0 c0b
+port 17 nsew
+rlabel metal2 279 45 279 45 0 c3b
+port 18 nsew
+rlabel metal1 2 3 2 3 0 gnd
+port 20 nsew
+rlabel metal1 2 97 2 97 0 vdd
+port 19 nsew
+<< end >>

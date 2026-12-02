@@ -1,0 +1,39 @@
+* NGSPICE file created from tgmux.ext - technology: scmos
+
+.subckt tgmux y s sb x0 x1 vdd gnd
+M1000 x1 a_34_59# y vdd pfet w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=1.296p ps=3.24u
+M1001 y sb x0 Gnd nfet w=0.72u l=0.18u
++  ad=0.5184p pd=2.16u as=0.648p ps=3.24u
+M1002 y s x0 vdd pfet w=1.8u l=0.18u
++  ad=1.296p pd=3.24u as=1.62p ps=5.4u
+M1003 x1 a_34_37# y Gnd nfet w=0.72u l=0.18u
++  ad=0.648p pd=3.24u as=0.5184p ps=2.16u
+C0 a_34_59# a_34_37# 0.0323f
+C1 a_34_59# vdd 0.23691f
+C2 a_34_59# y 0.04536f
+C3 a_34_59# x1 0.05052f
+C4 a_34_37# vdd 0.03111f
+C5 a_34_37# y 0.05704f
+C6 a_34_37# x1 0.05704f
+C7 vdd s 0.23691f
+C8 vdd x0 0.12278f
+C9 vdd y 0.10274f
+C10 vdd x1 0.12278f
+C11 vdd sb 0.03111f
+C12 s x0 0.04536f
+C13 s y 0.05052f
+C14 s sb 0.0323f
+C15 x0 sb 0.05704f
+C16 x0 gnd 0.02062f
+C17 y sb 0.05704f
+C18 y gnd 0.02062f
+C19 x1 gnd 0.02062f
+C20 gnd 0 0.20743f
+C21 sb 0 0.27552f
+C22 x1 0 0.17005f
+C23 y 0 0.16204f
+C24 x0 0 0.17005f
+C25 vdd 0 3.04933f
+C26 a_34_37# 0 0.27552f ; **FLOATING
+.ends

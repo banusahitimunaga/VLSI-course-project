@@ -1,0 +1,69 @@
+* NGSPICE file created from tg_32_80.ext - technology: scmos
+
+.subckt tg_32_80 y x en enb vdd gnd
+M1000 a_37_10# a_34_59# y vdd pfet w=1.8u l=0.18u
++  ad=1.296p pd=3.24u as=1.296p ps=3.24u
+M1001 a_55_10# a_52_37# a_37_10# Gnd nfet w=0.72u l=0.18u
++  ad=0.5184p pd=2.16u as=0.5184p ps=2.16u
+M1002 y en x Gnd nfet w=0.72u l=0.18u
++  ad=0.5184p pd=2.16u as=0.648p ps=3.24u
+M1003 a_55_10# a_52_59# a_37_10# vdd pfet w=1.8u l=0.18u
++  ad=1.296p pd=3.24u as=1.296p ps=3.24u
+M1004 y enb x vdd pfet w=1.8u l=0.18u
++  ad=1.296p pd=3.24u as=1.62p ps=5.4u
+M1005 a_73_10# a_70_37# a_55_10# Gnd nfet w=0.72u l=0.18u
++  ad=0.648p pd=3.24u as=0.5184p ps=2.16u
+M1006 a_37_10# a_34_37# y Gnd nfet w=0.72u l=0.18u
++  ad=0.5184p pd=2.16u as=0.5184p ps=2.16u
+M1007 a_73_10# a_70_59# a_55_10# vdd pfet w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=1.296p ps=3.24u
+C0 a_34_59# a_37_10# 0.05052f
+C1 a_34_59# a_34_37# 0.0323f
+C2 a_34_59# vdd 0.23691f
+C3 a_34_59# y 0.04536f
+C4 a_52_59# a_37_10# 0.04536f
+C5 a_52_59# a_55_10# 0.05052f
+C6 a_52_59# a_52_37# 0.0323f
+C7 a_52_59# vdd 0.23691f
+C8 a_70_59# a_55_10# 0.04536f
+C9 a_70_59# a_73_10# 0.05052f
+C10 a_70_59# a_70_37# 0.0323f
+C11 a_70_59# vdd 0.23691f
+C12 a_37_10# a_34_37# 0.05704f
+C13 a_37_10# a_52_37# 0.05704f
+C14 a_37_10# vdd 0.10274f
+C15 a_37_10# gnd 0.02062f
+C16 a_55_10# a_52_37# 0.05704f
+C17 a_55_10# a_70_37# 0.05704f
+C18 a_55_10# vdd 0.10274f
+C19 a_55_10# gnd 0.02062f
+C20 a_73_10# a_70_37# 0.05704f
+C21 a_73_10# vdd 0.12278f
+C22 a_73_10# gnd 0.02062f
+C23 a_34_37# vdd 0.03111f
+C24 a_34_37# y 0.05704f
+C25 a_52_37# vdd 0.03111f
+C26 a_70_37# vdd 0.03111f
+C27 vdd enb 0.23691f
+C28 vdd x 0.12278f
+C29 vdd y 0.10274f
+C30 vdd en 0.03111f
+C31 enb x 0.04536f
+C32 enb y 0.05052f
+C33 enb en 0.0323f
+C34 x en 0.05704f
+C35 x gnd 0.02062f
+C36 y en 0.05704f
+C37 y gnd 0.02062f
+C38 gnd 0 0.3377f
+C39 en 0 0.27552f
+C40 y 0 0.16204f
+C41 x 0 0.17005f
+C42 vdd 0 5.0742f
+C43 a_70_37# 0 0.27552f ; **FLOATING
+C44 a_52_37# 0 0.27552f ; **FLOATING
+C45 a_34_37# 0 0.27552f ; **FLOATING
+C46 a_73_10# 0 0.17005f ; **FLOATING
+C47 a_55_10# 0 0.16204f ; **FLOATING
+C48 a_37_10# 0 0.16204f ; **FLOATING
+.ends

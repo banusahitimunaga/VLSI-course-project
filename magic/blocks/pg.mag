@@ -1,0 +1,97 @@
+magic
+tech scmos
+timestamp 1794893207
+<< checkpaint >>
+rect -67 -67 283 171
+<< metal1 >>
+rect 0 94 4 100
+rect 0 0 4 6
+<< metal2 >>
+rect 8 53 11 61
+rect 17 44 20 52
+rect 26 30 29 70
+rect 35 53 38 70
+rect 35 39 38 47
+rect 44 44 47 61
+rect 53 53 56 70
+rect 53 30 56 47
+rect 62 39 65 70
+rect 80 53 83 61
+rect 71 44 74 47
+rect 107 44 110 61
+rect 116 44 119 47
+rect 134 44 137 61
+rect 170 53 173 61
+rect 143 39 146 47
+rect 161 44 164 52
+rect 197 44 200 61
+rect 206 44 209 47
+<< m3contact >>
+rect 25 70 30 75
+rect 34 70 39 75
+rect 52 70 57 75
+rect 61 70 66 75
+rect 7 61 12 66
+rect 16 52 21 57
+rect 43 61 48 66
+rect 34 34 39 39
+rect 79 61 84 66
+rect 106 61 111 66
+rect 133 61 138 66
+rect 169 61 174 66
+rect 196 61 201 66
+rect 160 52 165 57
+rect 61 34 66 39
+rect 142 34 147 39
+rect 25 25 30 30
+rect 52 25 57 30
+<< metal3 >>
+rect 30 71 34 74
+rect 57 71 61 74
+rect 12 62 43 65
+rect 48 62 79 65
+rect 84 62 106 65
+rect 138 62 169 65
+rect 174 62 196 65
+rect 21 53 160 56
+rect 39 35 61 38
+rect 66 35 142 38
+rect 30 26 52 29
+use xor2  X1 ../cells
+timestamp 1793857761
+transform 1 0 0 0 1 0
+box 0 0 90 104
+use inv_4_10  X2 ../cells
+timestamp 1793864846
+transform 1 0 90 0 1 0
+box 0 0 36 104
+use nand2  X3 ../cells
+timestamp 1793794424
+transform 1 0 126 0 1 0
+box 0 0 54 104
+use inv_4_10  X4
+timestamp 1793864846
+transform 1 0 180 0 1 0
+box 0 0 36 104
+<< labels >>
+rlabel metal2 45 45 45 45 0 p
+port 1 nsew
+rlabel metal2 117 45 117 45 0 pb
+port 2 nsew
+rlabel metal2 207 45 207 45 0 g
+port 3 nsew
+rlabel metal2 135 45 135 45 0 gb
+port 4 nsew
+rlabel m3contact 36 36 36 36 0 a
+port 5 nsew
+rlabel m3contact 27 27 27 27 0 ab
+port 6 nsew
+rlabel metal2 18 45 18 45 0 b
+port 7 nsew
+rlabel metal2 72 45 72 45 0 bb
+port 8 nsew
+rlabel metal1 2 3 2 3 0 gnd
+port 10 nsew
+rlabel metal1 2 97 2 97 0 vdd
+port 9 nsew
+<< end >>
